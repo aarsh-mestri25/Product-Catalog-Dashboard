@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/Product-Catalog-Dashboard/static/css/main.14a6a252.css",
+    "main.js": "/Product-Catalog-Dashboard/static/js/main.d5b91d4d.js",
+    "static/js/453.02e7e342.chunk.js": "/Product-Catalog-Dashboard/static/js/453.02e7e342.chunk.js",
+    "index.html": "/Product-Catalog-Dashboard/index.html",
+    "main.14a6a252.css.map": "/Product-Catalog-Dashboard/static/css/main.14a6a252.css.map",
+    "main.d5b91d4d.js.map": "/Product-Catalog-Dashboard/static/js/main.d5b91d4d.js.map",
+    "453.02e7e342.chunk.js.map": "/Product-Catalog-Dashboard/static/js/453.02e7e342.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.14a6a252.css",
+    "static/js/main.d5b91d4d.js"
+  ]
+}
